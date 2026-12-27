@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | BIT Year 2 Semester 1 Exam Timetable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --ink: #14213d;
+      --muted: #55627a;
+      --line: #d8dee8;
+      --accent: #1f5f8b;
+      --accent-soft: #e3eef6;
+      --focus: #ffb703;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    nav {
+      background: var(--ink);
+      padding: 0 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    nav a {
+      color: #dbe4f0;
+      text-decoration: none;
+      padding: 0.9rem 1rem;
+      font-weight: 500;
+      border-bottom: 3px solid transparent;
+    }
+
+    nav a:hover { color: #fff; }
+
+    nav a[aria-current="page"] {
+      color: #fff;
+      border-bottom-color: var(--focus);
+    }
+
+    main {
+      max-width: 62rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    h1 {
+      font-family: "IBM Plex Serif", Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+    }
+
+    .intro {
+      max-width: 42rem;
+      color: var(--muted);
+      margin: 0 0 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 1rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 44rem;
+    }
+
+    caption {
+      text-align: left;
+      padding: 1rem 1.1rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.85rem 1.1rem;
+      vertical-align: top;
+    }
+
+    thead th {
+      background: var(--accent-soft);
+      font-weight: 600;
+      font-size: 0.9rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    tbody tr + tr td,
+    tbody tr + tr th {
+      border-top: 1px solid var(--line);
+    }
+
+    tbody th { font-weight: 600; }
+
+    .code { white-space: nowrap; font-weight: 500; }
+    .time { white-space: nowrap; }
+
+    .notes {
+      margin-top: 2rem;
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .notes p { margin: 0; color: var(--muted); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1.5rem;
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  
+  <main>
+    <h1>BIT Year 2 Semester 1 Examination Timetable</h1>
+    <p class="intro">
+      Kirinyaga University, Bachelor of Science in Information Technology.
+      Seven exams run from 6 January to 12 January 2027. Check the date, time and venue for each unit below.
+    </p>
+
+    <h2>Exam schedule</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>BIT Year 2 Semester 1, January 2027</caption>
+        <thead>
+          <tr>
+            <th scope="col">Date</th>
+            <th scope="col">Time</th>
+            <th scope="col">Unit code</th>
+            <th scope="col">Unit name</th>
+            <th scope="col">Venue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Wed 6 Jan 2027</th>
+            <td class="time">4:30 PM - 6:30 PM</td>
+            <td class="code">SPC 2204</td>
+            <td>Object Oriented Programming I</td>
+            <td>KLH 302 / KLH 303</td>
+          </tr>
+          <tr>
+            <th scope="row">Fri 8 Jan 2027</th>
+            <td class="time">10:30 AM - 12:30 PM</td>
+            <td class="code">SPI 2201</td>
+            <td>Web Application Development I</td>
+            <td>KLH 501</td>
+          </tr>
+          <tr>
+            <th scope="row">Fri 8 Jan 2027</th>
+            <td class="time">4:30 PM - 6:30 PM</td>
+            <td class="code">SPC 2207</td>
+            <td>Digital Logic</td>
+            <td>KLH 501</td>
+          </tr>
+          <tr>
+            <th scope="row">Mon 11 Jan 2027</th>
+            <td class="time">4:30 PM - 6:30 PM</td>
+            <td class="code">SPI 2203</td>
+            <td>Software Engineering I</td>
+            <td>AUD A</td>
+          </tr>
+          <tr>
+            <th scope="row">Tue 12 Jan 2027</th>
+            <td class="time">10:30 AM - 12:30 PM</td>
+            <td class="code">SPM 2101</td>
+            <td>Calculus I</td>
+            <td>JSM 404 / JSM 405</td>
+          </tr>
+          <tr>
+            <th scope="row">Tue 12 Jan 2027</th>
+            <td class="time">1:30 PM - 3:30 PM</td>
+            <td class="code">STA 2240</td>
+            <td>Probability and Statistics II</td>
+            <td>AUD A / AUD B</td>
+          </tr>
+          <tr>
+            <th scope="row">Tue 12 Jan 2027</th>
+            <td class="time">4:30 PM - 6:30 PM</td>
+            <td class="code">SPI 2202</td>
+            <td>Network Design and Management</td>
+            <td>AUD A / AUD B</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="notes">
+      <p>Tuesday 12 January has three exams back to back, so plan your revision and meals around that day.</p>
+    </div>
+  </main>
+
+  <footer>
+    Kirinyaga University &middot; BIT Year 2 Semester 1
+  </footer>
+</body>
+</html>
